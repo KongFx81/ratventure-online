@@ -4,16 +4,34 @@
 
 MMORPG 2D em pixel art: oito reinos de animais, classes, Casas Nobres, espiões, masmorras, profissões, guildas e um caminho moral com consequências. Joga sozinho ou com amigos, no teu próprio servidor.
 
-**Versão atual: 1.1.0-beta** · [todas as versões](https://github.com/KongFx81/ratventure-online/releases)
+**Versão atual: 1.1.5-beta** · [todas as versões](https://github.com/KongFx81/ratventure-online/releases)
 
 ## ⬇ Descarregar
 
 ### **[Ratventure-Online.exe](https://github.com/KongFx81/ratventure-online/releases/latest/download/Ratventure-Online.exe)** (0.6 MB)
 
-## 🛠 Instalar
+### ▶ [Jogar no browser, sem instalar](https://kongfx81.github.io/ratventure-online/)
+
+Funciona em qualquer PC (também com o Controlo Inteligente de Aplicações ligado). O progresso fica guardado no browser. Para jogar com amigos usa a versão instalada.
+
+## 🛠 Instalar (recomendado, funciona em qualquer PC)
+
+1. Carrega na tecla **Windows**, escreve **PowerShell** e carrega em **Enter**.
+2. Copia esta linha, cola-a na janela azul (botão direito cola) e carrega em **Enter**:
+
+```powershell
+irm https://raw.githubusercontent.com/KongFx81/ratventure-online/main/instalar.ps1 | iex
+```
+
+3. Abre-se o instalador: carrega em **INSTALAR**. Fica o ícone **Ratventure Online** no ambiente de trabalho e no menu Iniciar.
+
+Só usa o Windows e o Node.js oficial, por isso funciona mesmo com o **Controlo Inteligente de Aplicações** ligado.
+
+## 🛠 Instalar com o .exe
 
 1. Abre o **Ratventure-Online.exe** que descarregaste.
 2. Se o Windows mostrar «O Windows protegeu o PC», carrega em **Mais informações** → **Executar mesmo assim**.
+   Se aparecer «O Controlo Inteligente de Aplicações bloqueou…», usa o método de cima (PowerShell).
 3. No instalador, carrega em **INSTALAR**. Não precisa de administrador; na primeira vez prepara sozinho o que falta (cerca de 30 MB).
 4. Pronto: joga pelo ícone **Ratventure Online** no ambiente de trabalho.
 
@@ -21,9 +39,9 @@ MMORPG 2D em pixel art: oito reinos de animais, classes, Casas Nobres, espiões,
 
 Automáticas: o jogo procura versões novas quando abre e a cada 30 minutos, descarrega-as, confirma que estão intactas e instala-as sozinho. Também há o botão **🐙 Atualizar pelo GitHub** no launcher.
 
-## 🆕 Novidades da 1.1.0-beta
+## 🆕 Novidades da 1.1.5-beta
 
-- First "release"
+- Just a Game of a rat
 
 ## 💾 Os teus dados
 
