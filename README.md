@@ -1,0 +1,35 @@
+<p align="center"><img src="icone.png" width="128" alt="Ratventure Online"></p>
+
+# Ratventure Online
+
+MMORPG 2D em pixel art: oito reinos de animais, classes, Casas Nobres, espiões, masmorras, profissões, guildas e um caminho moral com consequências. Joga sozinho ou com amigos, no teu próprio servidor.
+
+**Versão atual: 1.1.0-beta** · [todas as versões](https://github.com/KongFx81/ratventure-online/releases)
+
+## ⬇ Descarregar
+
+### **[Ratventure-Online.exe](https://github.com/KongFx81/ratventure-online/releases/latest/download/Ratventure-Online.exe)** (0.6 MB)
+
+## 🛠 Instalar
+
+1. Abre o **Ratventure-Online.exe** que descarregaste.
+2. Se o Windows mostrar «O Windows protegeu o PC», carrega em **Mais informações** → **Executar mesmo assim**.
+3. No instalador, carrega em **INSTALAR**. Não precisa de administrador; na primeira vez prepara sozinho o que falta (cerca de 30 MB).
+4. Pronto: joga pelo ícone **Ratventure Online** no ambiente de trabalho.
+
+## 🔄 Atualizações
+
+Automáticas: o jogo procura versões novas quando abre e a cada 30 minutos, descarrega-as, confirma que estão intactas e instala-as sozinho. Também há o botão **🐙 Atualizar pelo GitHub** no launcher.
+
+## 🆕 Novidades da 1.1.0-beta
+
+- First "release"
+
+## 💾 Os teus dados
+
+Mundos e personagens ficam no teu PC. Ao desinstalar (em «Aplicações instaladas» do Windows) podes guardá-los em Documentos.
+
+<sub>Mac e Linux: [Ratventure-Online.zip](https://github.com/KongFx81/ratventure-online/releases/latest/download/Ratventure-Online.zip): descompacta e abre o iniciar.command (Mac) ou corre sh iniciar.sh (Linux).</sub>
+
+---
+© 2026 Dinis Pires Teixeira. Todos os direitos reservados.
