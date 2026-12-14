@@ -4,11 +4,11 @@
 
 MMORPG 2D em pixel art: oito reinos de animais, classes, Casas Nobres, espiões, masmorras, profissões, guildas e um caminho moral com consequências. Joga sozinho ou com amigos, no teu próprio servidor.
 
-**Versão atual: 1.3.2-beta** · [todas as versões](https://github.com/KongFx81/ratventure-online/releases)
+**Versão atual: 1.7.0-beta** · [todas as versões](https://github.com/KongFx81/ratventure-online/releases)
 
 ## ⬇ Descarregar
 
-### **[Ratventure-Online.exe](https://github.com/KongFx81/ratventure-online/releases/latest/download/Ratventure-Online.exe)** (0.6 MB)
+### **[Ratventure-Online.exe](https://github.com/KongFx81/ratventure-online/releases/latest/download/Ratventure-Online.exe)** (0.7 MB)
 
 ### ▶ [Jogar no browser, sem instalar](https://kongfx81.github.io/ratventure-online/)
 
@@ -39,9 +39,11 @@ Só usa o Windows e o Node.js oficial, por isso funciona mesmo com o **Controlo 
 
 Automáticas: o jogo procura versões novas quando abre e a cada 30 minutos, descarrega-as, confirma que estão intactas e instala-as sozinho. Também há o botão **🐙 Atualizar pelo GitHub** no launcher.
 
-## 🆕 Novidades da 1.3.2-beta
+## 🆕 Novidades da 1.7.0-beta
 
-- Melhorias e correções
+- Prólogo: carregas o caixote com os braços no ar e a arma às costas.
+- Dentro de casas e edifícios a arma vai às costas; o botão da arma saca-a ou guarda-a.
+- De arma na mão, os aldeões entram em pânico e não falam contigo.
 
 ## 💾 Os teus dados
 
