@@ -8,7 +8,7 @@ MMORPG 2D em pixel art: oito reinos de animais, classes, Casas Nobres, espiões,
 
 ## ⬇ Descarregar
 
-### **[Ratventure-Online.exe](https://github.com/KongFx81/ratventure-online/releases/latest/download/Ratventure-Online.exe)**
+### **[Ratventure-Online.exe](https://github.com/KongFx81/ratventure-online/releases/latest/download/Ratventure-Online.exe)** (0.7 MB)
 
 ### ▶ [Jogar no browser, sem instalar](https://kongfx81.github.io/ratventure-online/)
 
