@@ -1,4 +1,4 @@
-# Instalador do Ratventure Online.
+# Instalador do Wildventure Online.
 # Uso (PowerShell): irm https://raw.githubusercontent.com/KongFx81/ratventure-online/main/instalar.ps1 | iex
 # So usa comandos do Windows e o Node.js oficial (assinado). Funciona com o Controlo Inteligente de Aplicacoes ligado.
 $ErrorActionPreference = 'Stop'
@@ -9,7 +9,7 @@ $arch = 'x64'
 if ($env:PROCESSOR_ARCHITECTURE -eq 'ARM64') { $arch = 'arm64' }
 $d = Join-Path $env:TEMP 'ratventure-instalar'
 Write-Host ''
-Write-Host '  Ratventure Online - instalador' -ForegroundColor Yellow
+Write-Host '  Wildventure Online - instalador' -ForegroundColor Yellow
 Write-Host ''
 if (Test-Path $d) { Remove-Item $d -Recurse -Force }
 New-Item -ItemType Directory -Path $d | Out-Null
