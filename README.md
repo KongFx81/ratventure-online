@@ -4,11 +4,11 @@
 
 MMORPG 2D em pixel art: oito reinos de animais, classes, Casas Nobres, espiões, masmorras, profissões, guildas e um caminho moral com consequências. Joga sozinho ou com amigos, no teu próprio servidor.
 
-**Versão atual: Omega 008.1** · [todas as versões](https://github.com/KongFx81/ratventure-online/releases)
+**Versão atual: Omega 008.2** · [todas as versões](https://github.com/KongFx81/ratventure-online/releases)
 
 ## ⬇ Descarregar
 
-### **[Ratventure-Online.exe](https://github.com/KongFx81/ratventure-online/releases/latest/download/Ratventure-Online.exe)** (156.8 MB)
+### **[Ratventure-Online.exe](https://github.com/KongFx81/ratventure-online/releases/latest/download/Ratventure-Online.exe)** (157.5 MB)
 
 ### ▶ [Jogar no browser, sem instalar](https://kongfx81.github.io/ratventure-online/)
 
@@ -39,9 +39,12 @@ Só usa o Windows e o Node.js oficial, por isso funciona mesmo com o **Controlo 
 
 Automáticas: o jogo procura versões novas quando abre e a cada 30 minutos, descarrega-as, confirma que estão intactas e instala-as sozinho. Também há o botão **🐙 Atualizar pelo GitHub** no launcher.
 
-## 🆕 Novidades da 3.8.1-omega
+## 🆕 Novidades da 3.8.2-omega
 
-- Omega
+- Cada reino tem o seu Salão das Missões, com o brasão do pergaminho por cima da porta e um quadro de avisos ao lado.
+- Já se distinguem ao longe as tabernas (a caneca), as lojas (a bolsa) e as casas nobres (estandartes nas cores da casa). As raposas fazem as delas em barro pintado.
+- No reino dos ratos há um caminho de pedra até ao Salão das Missões e às casas ao lado. Já não se passa por dentro delas.
+- A página do projeto passa a mostrar o número Omega.
 
 ## 💾 Os teus dados
 
