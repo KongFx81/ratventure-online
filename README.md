@@ -4,7 +4,7 @@
 
 MMORPG 2D em pixel art: oito reinos de animais, classes, Casas Nobres, espiões, masmorras, profissões, guildas e um caminho moral com consequências. Joga sozinho ou com amigos, no teu próprio servidor.
 
-**Versão atual: 3.8.1-omega** · [todas as versões](https://github.com/KongFx81/ratventure-online/releases)
+**Versão atual: Omega 008.1** · [todas as versões](https://github.com/KongFx81/ratventure-online/releases)
 
 ## ⬇ Descarregar
 
